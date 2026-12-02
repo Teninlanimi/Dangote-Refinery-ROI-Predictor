@@ -8,6 +8,8 @@ refinery's own H1 2026 results.
 
 **Live site: [dangote-refinery-roi-predictor.vercel.app](https://dangote-refinery-roi-predictor.vercel.app)**
 
+**Paper:** [Pricing a refinery with one profitable half-year](paper/dangote-refinery-ipo-paper.md) ([PDF](paper/dangote-refinery-ipo-paper.pdf)), a working paper on the method and results.
+
 **Now a production data product:** crude oil, petrol and diesel prices and
 the naira exchange rate are pulled on a schedule, validated, stored in PostgreSQL, and fed into
 the model; the site runs free on Vercel + Neon with the pipeline on GitHub Actions
@@ -177,6 +179,7 @@ pipeline/
   market.py             read helpers: latest, history, crude factor, crack spread, FX trend
   db.py                 SQLAlchemy tables (SQLite locally, PostgreSQL in prod)
 tests/                  pytest suite (no network needed)
+paper/                  working paper (Markdown + PDF) and its figures
 Dockerfile, docker-compose.yml, deploy/   Docker stack, free + AWS deploy guides
 .github/workflows/      ci.yml (tests + Docker build), ingest.yml (scheduled pipeline)
 render.yaml             Render blueprint (alternative host; Render asks for a card to verify)
